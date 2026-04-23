@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+.app{
+    background-color: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto;
+    border-radius: 20px;
+    padding: 20px;
+}
+.app h1{
+    font-size: 25px;
+    color: #001e4d;
+    border-bottom: 1px solid black;
+    padding-bottom: 30px;
+}
+.quiz{
+    padding: 20px 0;
+}
+.quiz h2{
+    font-size: 18px;
+}
+.btn{
+    background-color: white;
+    color: black;
+    width: 100%;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px 0;
+    transition: all 0.3s;
+}
+.btn:hover{
+    background-color: #222;
+    color: #fff;
+}
+#next-btn{
+    background-color: black;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: none;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 20px 0;
+    display: none;
+}
